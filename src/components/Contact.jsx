@@ -1,7 +1,7 @@
 const CONTACT_LINKS = [
   { label: 'email', value: 'ashaheer442@gmail.com', href: 'mailto:ashaheer442@gmail.com' },
   { label: 'linkedin', value: 'linkedin.com/in/shaheer-ahmed-cs', href: 'https://linkedin.com/in/shaheer-ahmed-cs' },
-  { label: 'github', value: 'github.com/shaheer-dev', href: 'https://github.com/shaheer-dev' },
+  { label: 'github', value: 'github.com/shaheer442', href: 'https://github.com/shaheer442' },
 ];
 
 export default function Contact() {
