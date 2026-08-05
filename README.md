@@ -1,6 +1,8 @@
 shaheer.dev — Personal Portfolio
+
 A personal portfolio website built with React and Vite, featuring a terminal-inspired animated hero section that types out information like a real command-line session.
-🔗 (Live site:) https://vercel.com/shaheer442s-projects/portfolio-website/3PCjrSAURtjRTZ9WauL535RHuhmU
+
+🔗 (Live site:) https://portfolio-website-teal-phi-60.vercel.app
 
 ## Features
 
